@@ -1,0 +1,24 @@
+{
+  "agent_name": "Chat Assistant Agent",
+  "agent_id": "699ef8c564e1fa89bdac0c2b",
+  "description": "Helps users compose messages, suggests smart replies based on conversation context, and summarizes long chat threads. Operates as an in-chat AI helper.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "response_type": "string",
+    "suggestions": [
+      "string"
+    ],
+    "summary": "string",
+    "composed_message": "string"
+  },
+  "example_response": {
+    "response_type": "Type of response: smart_reply, summary, or compose",
+    "suggestions": [
+      "sample string"
+    ],
+    "summary": "Conversation summary text (for summary type)",
+    "composed_message": "Drafted message (for compose type)"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "agent_name": "Chat Assistant Agent",
+  "agent_id": "699ef8c564e1fa89bdac0c2b",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "response_type": "string",
+    "suggestions": "array of strings",
+    "summary": "string",
+    "composed_message": "string"
+  },
+  "sample_response": {
+    "response_type": "smart_reply",
+    "suggestions": [
+      "Sounds great! Let me know when you're free.",
+      "I'll check my schedule and get back to you.",
+      "That works for me! See you then."
+    ],
+    "summary": "",
+    "composed_message": ""
+  }
+}
